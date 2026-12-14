@@ -1,0 +1,12 @@
+nav {
+    background-color: beige;
+    padding: 20px;
+}
+
+nav a {
+    padding: 15px
+}
+
+nav a.active {
+    font-weight: bold;
+}
